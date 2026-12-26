@@ -1,0 +1,6 @@
+{
+  "name": "KTH Sasaka Patengan",
+  "description": "Kelompok Tani Hutan Sasaka Patengan - Pengelolaan Hutan Lestari & Ekowisata Rancabali, Bandung",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

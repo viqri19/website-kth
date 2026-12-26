@@ -1,0 +1,56 @@
+export interface Member {
+  no: number;
+  name: string;
+  gender: 'L' | 'P';
+  nikMasked: string;
+  address: string;
+}
+
+export const OFFICIAL_MEMBERS: Member[] = [
+  { no: 1, name: 'A Dudin', gender: 'L', nikMasked: '320440100145****', address: 'Patengan' },
+  { no: 2, name: 'Ade Aca', gender: 'L', nikMasked: '320440061266****', address: 'Patengan' },
+  { no: 3, name: 'Ade Dana', gender: 'L', nikMasked: '320440020357****', address: 'Patengan' },
+  { no: 4, name: 'Ade R', gender: 'L', nikMasked: '320440010758****', address: 'Patengan' },
+  { no: 5, name: 'Adi Jamaludin', gender: 'L', nikMasked: '320440090172****', address: 'Patengan' },
+  { no: 6, name: 'Adi Sopandi', gender: 'L', nikMasked: '320440090780****', address: 'Patengan' },
+  { no: 7, name: 'Adis', gender: 'L', nikMasked: '320440190360****', address: 'Patengan' },
+  { no: 8, name: 'Agus Arifin', gender: 'L', nikMasked: '320440010173****', address: 'Patengan' },
+  { no: 9, name: 'Agus Hermawan', gender: 'L', nikMasked: '320440170892****', address: 'Alamendah' },
+  { no: 10, name: 'Agus Suryana', gender: 'L', nikMasked: '320440391206****', address: 'Alamendah' },
+  { no: 11, name: 'Agus Sutiana', gender: 'L', nikMasked: '320440290780****', address: 'Patengan' },
+  { no: 12, name: 'Ai Sumarni', gender: 'P', nikMasked: '320444540879****', address: 'Ciluncat' },
+  { no: 13, name: 'Aja', gender: 'L', nikMasked: '320439150261****', address: 'Ciwidey' },
+  { no: 14, name: 'Aldi', gender: 'L', nikMasked: '320440280485****', address: 'Alamendah' },
+  { no: 15, name: 'Aman A', gender: 'L', nikMasked: '320440010753****', address: 'Patengan' },
+  { no: 16, name: 'Anah', gender: 'P', nikMasked: '320440570661****', address: 'Patengan' },
+  { no: 17, name: 'Andi Suhandi', gender: 'L', nikMasked: '320440120553****', address: 'Patengan' },
+  { no: 18, name: 'Asep Abdurahman', gender: 'L', nikMasked: '320440090961****', address: 'Patengan' },
+  { no: 19, name: 'Asep Enah', gender: 'L', nikMasked: '320440050566****', address: 'Patengan' },
+  { no: 20, name: 'Asep Kurniali', gender: 'L', nikMasked: '320440060674****', address: 'Patengan' },
+  { no: 75, name: 'Indra Solihin', gender: 'L', nikMasked: '320440090380****', address: 'Patengan' },
+  { no: 76, name: 'Irwan Maulana', gender: 'L', nikMasked: '320440220294****', address: 'Patengan' },
+  { no: 77, name: 'Jana Rodiana', gender: 'L', nikMasked: '320440120665****', address: 'Alamendah' },
+  { no: 78, name: 'Juhana', gender: 'L', nikMasked: '320440107470****', address: 'Patengan' },
+  { no: 79, name: 'Karyana', gender: 'L', nikMasked: '320440270777****', address: 'Patengan' },
+  { no: 80, name: 'Kokom', gender: 'P', nikMasked: '320440520748****', address: 'Patengan' },
+  { no: 81, name: 'Koswara', gender: 'L', nikMasked: '320440101600****', address: 'Lebakmuncung' },
+  { no: 82, name: 'Ledi', gender: 'L', nikMasked: '320440210495****', address: 'Patengan' },
+  { no: 83, name: 'Mahna', gender: 'L', nikMasked: '320440110750****', address: 'Patengan' },
+  { no: 84, name: 'Maman B Sahari', gender: 'L', nikMasked: '320440010132****', address: 'Patengan' },
+  { no: 85, name: 'Memen Sopian', gender: 'L', nikMasked: '320440251175****', address: 'Patengan' },
+  { no: 86, name: 'Muhamad Faisal', gender: 'L', nikMasked: '320440110597****', address: 'Alamendah' },
+  { no: 87, name: 'Muslim', gender: 'L', nikMasked: '320440240776****', address: 'Patengan' },
+  { no: 88, name: 'Nana', gender: 'L', nikMasked: '320440160755****', address: 'Patengan' },
+  { no: 89, name: 'Nani R', gender: 'P', nikMasked: '320440481075****', address: 'Patengan' },
+  { no: 90, name: 'Nano Nurhanudin', gender: 'L', nikMasked: '320440241088****', address: 'Patengan' },
+  { no: 91, name: 'Nur Cahya Budiman', gender: 'L', nikMasked: '320440101088****', address: 'Patengan' },
+  { no: 92, name: 'Oha', gender: 'L', nikMasked: '320440107440****', address: 'Patengan' },
+  { no: 93, name: 'Oman Rustaman', gender: 'L', nikMasked: '320440100172****', address: 'Patengan' },
+  { no: 94, name: 'Ondang Hidayat', gender: 'L', nikMasked: '320440170854****', address: 'Patengan' },
+  { no: 95, name: 'Otang C', gender: 'L', nikMasked: '320440010751****', address: 'Patengan' },
+  { no: 96, name: 'Rahmat', gender: 'L', nikMasked: '320440080472****', address: 'Patengan' },
+  { no: 97, name: 'Rahmat Rohimat', gender: 'L', nikMasked: '320440120378****', address: 'Patengan' },
+  { no: 98, name: 'Rahmat Setiawan', gender: 'L', nikMasked: '320415200177****', address: 'Cibodas' },
+  { no: 99, name: 'Reni Fatia', gender: 'P', nikMasked: '320440550173****', address: 'Patengan' },
+  { no: 100, name: 'Roni', gender: 'L', nikMasked: '320440280792****', address: 'Patengan' },
+];
